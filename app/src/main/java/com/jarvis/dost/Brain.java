@@ -106,7 +106,7 @@ public class Brain {
     static SharedPreferences prefs(Context c) { return c.getSharedPreferences("jarvis", Context.MODE_PRIVATE); }
 
     static String greeting(Context c) {
-        int h = new java.util.Calendar.getInstance().get(java.util.Calendar.HOUR_OF_DAY);
+        int h = java.util.Calendar.getInstance().get(java.util.Calendar.HOUR_OF_DAY);
         String base = h < 12 ? pick(GREET_M) : (h < 19 ? pick(GREET_D) : pick(GREET_N));
         String n = prefs(c).getString("name", "");
         return n.isEmpty() ? base : base + " " + n + "!";
