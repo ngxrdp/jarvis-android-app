@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:padding="14dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Setting"
+            android:textColor="@color/cyan"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:paddingBottom="12dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Tumhara naam" android:textColor="@color/dim" android:textSize="12sp" />
+        <EditText
+            android:id="@+id/name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/field_bg"
+            android:textColor="@color/text"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp"
+            android:inputType="textPersonName" />
+
+        <CheckBox
+            android:id="@+id/flirt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Filmy andaaz (flirty dost mode)"
+            android:textColor="@color/text"
+            android:paddingBottom="6dp" />
+
+        <CheckBox
+            android:id="@+id/voice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Meri awaaz me jawab"
+            android:textColor="@color/text"
+            android:paddingBottom="14dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Online AI (optional — apni API key)"
+            android:textColor="@color/cyan" android:textSize="13sp" android:paddingBottom="6dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="API base URL"
+            android:textColor="@color/dim" android:textSize="12sp" />
+        <EditText
+            android:id="@+id/base"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/field_bg"
+            android:textColor="@color/text"
+            android:hint="https://.../v1/chat/completions"
+            android:textColorHint="@color/dim"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"
+            android:inputType="textUri" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Model ka naam"
+            android:textColor="@color/dim" android:textSize="12sp" />
+        <EditText
+            android:id="@+id/model"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/field_bg"
+            android:textColor="@color/text"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"
+            android:inputType="text" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="API key"
+            android:textColor="@color/dim" android:textSize="12sp" />
+        <EditText
+            android:id="@+id/key"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/field_bg"
+            android:textColor="@color/text"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp"
+            android:inputType="textPassword" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Key sirf tumhare phone me rehti hai. Khali chhodo to app offline dimaag se chalegi."
+            android:textColor="@color/dim" android:textSize="11sp"
+            android:paddingBottom="14dp" />
+
+        <Button
+            android:id="@+id/save"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Save karo"
+            android:textColor="#FF04121F"
+            android:background="@drawable/btn_bg"
+            android:backgroundTint="@color/cyan" />
+    </LinearLayout>
+</ScrollView>
